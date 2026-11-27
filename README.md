@@ -63,7 +63,7 @@ Commercial, cloud-hosted LLM evaluation studios, managed agent observability pla
 
 ## 🛠️ Open-Source Equivalents &amp; Tools
 
-Free and open-source software (FOSS) LLM benchmarking harnesses, agent trajectory evaluators, RAG metrics libraries, self-hosted observability servers, and red-teaming frameworks. Sorted within each category by GitHub Stars_Count (descending).
+Free and open-source software (FOSS) LLM benchmarking harnesses, agent trajectory evaluators, RAG metrics libraries, self-hosted observability servers, and red-teaming frameworks. Sorted within each category by GitHub_Stars_Count (descending).
 
 ### 🤖 AI Agent &amp; Multi-Step Trajectory Evaluation Frameworks
 
