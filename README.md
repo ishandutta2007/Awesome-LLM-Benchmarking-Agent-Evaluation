@@ -44,31 +44,20 @@ A curated list of top LLM benchmarking suites, AI agent evaluation frameworks, R
 
 ## SaaS/Hosted Platforms
 
-
-
 Commercial, cloud-hosted LLM evaluation studios, managed agent observability platforms, and enterprise AI governance/guardrail suites.
 
-
-
-* **[LangSmith](https://langchain.com)** - Commercial unified DevOps platform by LangChain for debugging, testing, evaluating, and monitoring LLM and agentic applications.
-
-* **[Braintrust](https://braintrust.dev)** - Enterprise end-to-end AI evaluation, prompt playground, and real-time production logging platform for iterating on LLM apps.
-
-* **[Confident AI (DeepEval Cloud)](https://confident-ai.com)** - Cloud-hosted evaluation and observability platform built around DeepEval for collaborative dataset management and regression testing.
-
-* **[Arize AX (Arize AI)](https://arize.com)** - Enterprise ML and LLM observability platform offering automated evaluations, trace diagnostics, and production drift monitoring.
-
-* **[Galileo](https://galileo.ai)** - Commercial GenAI evaluation and observability suite featuring proprietary Luna evaluation foundation models for hallucination and agent metrics.
-
-* **[Humanloop](https://humanloop.com)** - Enterprise LLM evaluation and prompt management platform combining human-in-the-loop review with automated CI/CD evals.
-
-* **[TruEra (Snowflake)](https://truera.com)** - Commercial AI quality and LLM observability platform powering enterprise model diagnostics and evaluation workflows.
-
-* **[Patronus AI](https://patronus.ai)** - Automated AI evaluation and security platform offering specialized evaluator models, adversarial testing, and benchmark generation.
-
-* **[Fiddler AI](https://fiddler.ai)** - Enterprise AI observability and trust platform providing real-time LLM guardrails, hallucination detection, and safety metrics.
-
-* **[W&B Weave (Weights & Biases)](https://wandb.ai)** - Hosted toolkit for tracking, evaluating, and debugging generative AI applications and multi-step agent trajectories.
+| Product | Description | Valuation / Revenue Scale | Starting Paid Tier Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[TruEra (Snowflake)](https://truera.com)** | Commercial AI quality and LLM observability platform powering enterprise model diagnostics (acquired by Snowflake). | **$90B - $118B** (Parent Snowflake Market Cap; TruEra raised ~$43M pre-acquisition) | $2.00 - $4.00 per Snowflake Credit (Consumption-based) | 30-day trial with $400 in free credits; TruLens open-source library is free |
+| **[LangSmith](https://langchain.com)** | Commercial unified DevOps platform by LangChain for debugging, testing, evaluating, and monitoring LLM & agent apps. | **$3B** (Valuation, Series C led by CapitalG) | $39/seat/month (Plus plan, includes 10,000 base traces/month) | 1 seat, 5,000 base traces/month, 14-day retention |
+| **[W&B Weave (Weights & Biases)](https://wandb.ai)** | Hosted toolkit for tracking, evaluating, and debugging generative AI applications and multi-step agent trajectories. | **$1.25B - $1.7B** (Valuation, backed by Coatue, Insight, CoreWeave) | $60/month (Pro plan, up to 10 seats, 1.5 GB Weave ingestion/month) | Up to 5 seats, 1 GB Weave data ingestion/month, 5 GB storage |
+| **[Arize AX (Arize AI)](https://arize.com)** | Enterprise ML and LLM observability platform offering automated evaluations, trace diagnostics, and drift monitoring. | **$915M** (Acquired by Dynatrace; previously Series C) | $50/month (AX Pro plan, 50,000 spans/month, 10 GB storage) | 25,000 spans/month, 1 GB storage, 15-day retention, 10 issues/month |
+| **[Braintrust](https://braintrust.dev)** | Enterprise end-to-end AI evaluation, prompt playground, and real-time production logging platform. | **$800M** (Valuation, Series B led by ICONIQ Capital) | $249/month (Pro plan; overage $2.50/1k scores, $4/GB) | 1 GB data/month, 10,000 scores/month, $10 monthly credits, 14-day retention |
+| **[Patronus AI](https://patronus.ai)** | Automated AI evaluation and security platform offering specialized evaluator models and adversarial testing. | **$250M - $500M** (Estimated valuation, Series C funded) | $10 per 1,000 evaluator calls (Small model) / $20 per 1,000 calls (Large model) | 2 projects, 5 experiments/project, 14-day retention, $5-$10 trial credits |
+| **[Galileo](https://galileo.ai)** | Commercial GenAI evaluation and observability suite featuring proprietary Luna evaluation foundation models. | **$100M - $250M** (Valuation, Series B led by Battery Ventures) | $100/month (Pro plan billed annually, covers 50,000 traces/month) | 5,000 traces/month, unlimited users & custom evals, community support |
+| **[Fiddler AI](https://fiddler.ai)** | Enterprise AI observability and trust platform providing real-time LLM guardrails and safety metrics. | **~$100M - $150M** (Valuation, $30M Series C, raised $72M total) | $0.002 per trace (Developer plan, usage-based) | Free real-time guardrails (Centor Models) for PII, injections & safety |
+| **[Humanloop](https://humanloop.com)** | Enterprise LLM evaluation and prompt management platform combining human-in-the-loop review with automated evals. | **Acqui-hired by Anthropic ($61.5B - $965B)** (Raised $7.9M Seed; commercial product sunset post-acquisition) | Acqui-hired by Anthropic (Historic self-serve plan started at $250/month) | Historically 2 team members, 50 evaluation runs, 10,000 logs/month |
+| **[Confident AI (DeepEval Cloud)](https://confident-ai.com)** | Cloud-hosted evaluation and observability platform built around DeepEval for collaborative dataset management. | **~$15M - $25M** (Seed stage, Y Combinator backed) | $200/month (Starter plan, unlimited seats, $1/GB-month overage) | 2 user seats, 1 project, 1 GB-month trace spans, 5 test runs/week |
 
 
 
