@@ -163,7 +163,7 @@
     <!-- Bottom Feature Highlights -->
     <g transform="translate(0, 115)">
       <text fill="#cbd5e1" class="subtitle-text" font-size="14">
-        ⚡ Open-Source Benchmarks &bull; 🌐 Hosted SaaS Observability &bull; 🛡️ AI Safety &amp; Guardrails
+        ⚡ Open-Source Benchmarks &#8226; 🌐 Hosted SaaS Observability &#8226; 🛡️ AI Safety &amp; Guardrails
       </text>
     </g>
   </g>
