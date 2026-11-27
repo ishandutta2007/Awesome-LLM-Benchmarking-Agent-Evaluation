@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation?style=social" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation?color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-LLM-Benchmarking-Agent-Evaluation/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License" /></a>
@@ -63,7 +63,7 @@ Commercial, cloud-hosted LLM evaluation studios, managed agent observability pla
 
 ## 🛠️ Open-Source Equivalents &amp; Tools
 
-Free and open-source software (FOSS) LLM benchmarking harnesses, agent trajectory evaluators, RAG metrics libraries, self-hosted observability servers, and red-teaming frameworks. Sorted within each category by GitHub star count (descending).
+Free and open-source software (FOSS) LLM benchmarking harnesses, agent trajectory evaluators, RAG metrics libraries, self-hosted observability servers, and red-teaming frameworks. Sorted within each category by GitHub Stars_Count (descending).
 
 ### 🤖 AI Agent &amp; Multi-Step Trajectory Evaluation Frameworks
 
@@ -141,5 +141,5 @@ Thank you for visiting and using this resource! If you find this curated collect
 Contributions are welcome! Feel free to open a Pull Request to add more open-source LLM benchmarking suites, agent evaluation harnesses, RAG scoring libraries, or observability tools.
 
 1. Fork the repository.
-2. Add your project under the appropriate category with a concise description, GitHub link, and star badge.
+2. Add your project under the appropriate category with a concise description, GitHub link, and Stars_Badge.
 3. Submit a Pull Request.
